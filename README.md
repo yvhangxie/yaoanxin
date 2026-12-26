@@ -9,3 +9,8 @@
 > 本页面是交互原型，不是医疗器械，不提供诊断、处方或剂量调整建议。相互作用初筛基于简化规则库，不能替代医生或药师审核。
 
 GitHub Pages: https://yvhangxie.github.io/yaoanxin/
+
+
+## 3分钟功能演示视频
+
+在线观看：https://yvhangxie.github.io/yaoanxin/watch/
